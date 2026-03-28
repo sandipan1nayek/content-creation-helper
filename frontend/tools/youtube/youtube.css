@@ -1,0 +1,5 @@
+/* Specific styling only applied to the YouTube Tool */
+.yt-custom-bg {
+    background-color: #2a1b1b; /* Subtle red tint for YouTube identity */
+    border-color: #aa2222;
+}

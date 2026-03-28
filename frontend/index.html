@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Multi-Tool Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tools/youtube/youtube.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>System Tools</h2>
+            <button id="btn-yt-trend" class="nav-btn">Launch YT Trend Finder</button>
+            <button id="btn-script" class="nav-btn" disabled>Launch Script Writer</button>
+        </aside>
+
+        <main class="workspace">
+            <div id="tab-bar" class="tab-bar"></div>
+            <div id="tab-content" class="tab-content"></div>
+        </main>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
